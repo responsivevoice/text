@@ -138,11 +138,18 @@ describe('chunkText', () => {
   });
 
   describe('character limit options', () => {
-    it('should use default character limit (100)', () => {
-      // Text shorter than 100 should be single chunk
+    it('should use default character limit (200)', () => {
       const shortText = 'This is a short text that is under 100 characters.';
-      const result = chunkText(shortText);
-      expect(result).toHaveLength(1);
+      expect(chunkText(shortText)).toHaveLength(1);
+
+      // Between 100 and 200 chars: one chunk at the default, two at 100.
+      const midText =
+        'This sentence runs past one hundred characters in total. ' +
+        'It carries a second sentence so the chunker has a boundary to use here.';
+      expect(midText.length).toBeGreaterThan(100);
+      expect(midText.length).toBeLessThan(200);
+      expect(chunkText(midText)).toHaveLength(1);
+      expect(chunkText(midText, { characterLimit: 100 })).toHaveLength(2);
     });
 
     it('should respect custom character limit', () => {

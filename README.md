@@ -39,7 +39,7 @@ import {
 } from '@responsivevoice/text';
 
 const chunks = chunkText('Long text to split for TTS...', {
-  characterLimit: 100,
+  characterLimit: 200,
 });
 const durationMs = getEstimatedTimeLength('Hello, how are you today?');
 const hash = djb2Hash('Hello world');

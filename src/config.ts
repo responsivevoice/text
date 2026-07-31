@@ -6,7 +6,7 @@
  * Default character limit for text chunking
  * Text longer than this will be split into multiple utterances
  */
-export const DEFAULT_CHARACTER_LIMIT = 100;
+export const DEFAULT_CHARACTER_LIMIT = 200;
 
 /**
  * Maximum allowed character limit

@@ -25,7 +25,7 @@ export function chunkText(text: string, options?: ChunkerOptions): TextChunk[];
 export function createTextChunker(defaultOptions?: ChunkerOptions): (text: string, options?: ChunkerOptions) => TextChunk[];
 
 // @public
-export const DEFAULT_CHARACTER_LIMIT = 100;
+export const DEFAULT_CHARACTER_LIMIT = 200;
 
 // @public
 export function djb2Hash(str: string): string;
