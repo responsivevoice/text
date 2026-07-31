@@ -1,5 +1,11 @@
 # @responsivevoice/text
 
+## 2.1.0
+
+### Minor Changes
+
+- Raise the default chunk size for native voices and for voices served by the API.
+
 ## 2.0.0
 
 First public release of the rebuilt ResponsiveVoice — a complete, TypeScript-first rewrite of the original library, now split into focused, independently-versioned packages.
